@@ -1,394 +1,316 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Killian Infante | Portfolio BTS SIO SLAM</title>
-    <!-- Google Fonts & Font Awesome -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Open+Sans+Condensed:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Knewave&display=swap" rel="stylesheet">
-    <!-- Fichier CSS externe -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Killian Infante — Portfolio BTS SIO SLAM · Épreuve E5</title>
+  <meta name="description" content="Portfolio de Killian Infante, étudiant en 2e année de BTS SIO option SLAM à Hitema (Paris) : parcours, réalisations professionnelles, tableau de synthèse et veille technologique.">
+  <meta property="og:title" content="Killian Infante — Portfolio BTS SIO SLAM">
+  <meta property="og:description" content="Parcours, réalisations professionnelles, compétences du bloc 1 et veille technologique.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1660611957745-e9d1925e75cb?w=1200&q=80">
+  <meta name="theme-color" content="#FCF7F1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FCF7F1'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='34' text-anchor='middle' fill='%232A1D15'%3EK%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- SIDEBAR FIXE -->
-    <aside class="sidebar">
-        <div class="sidebar-inner">
-            <div class="profile">
-                <div class="avatar">
-                    <span>K</span>
-                </div>
-                <h2>Killian Infante</h2>
-                <p class="badge">BTS SIO SLAM • 2026</p>
-            </div>
-            
-            <nav class="nav">
-                <ul>
-                    <li><a href="#accueil" class="nav-link active"><i class="fas fa-home"></i>Accueil</a></li>
-                    <li><a href="#parcours" class="nav-link"><i class="fas fa-road"></i>Parcours</a></li>
-                    <li><a href="#competences" class="nav-link"><i class="fas fa-cogs"></i>Compétences</a></li>
-                    <li><a href="#projets" class="nav-link"><i class="fas fa-code-branch"></i>Projets</a></li>
-                    <li><a href="#veille" class="nav-link"><i class="fas fa-satellite-dish"></i>Veille</a></li>
-                    <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i>Contact</a></li>
-                </ul>
-            </nav>          
-            
-            <div class="sidebar-contact">
-                <p><i class="fas fa-map-marker-alt"></i> Paris, France</p>
-                <p><i class="fas fa-envelope"></i> killian.i@email.com</p>
-            </div>
-            
-            <div class="sidebar-footer">
-                <div class="social">
-                    <a href="#" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                </div>
-            </div>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <!-- ================= EN-TÊTE ================= -->
+  <header class="top" id="top">
+    <div class="top__row">
+      <p class="top__side label">BTS SIO · SLAM</p>
+      <a href="#accueil" class="brand" aria-label="Killian Infante, retour en haut">
+        <span class="brand__name">Killian Infante</span>
+        <span class="brand__sub">Portfolio E5</span>
+      </a>
+      <a href="#contact" class="top__side top__side--right label">Contact</a>
+      <button class="burger label" aria-expanded="false" aria-controls="nav-list" aria-label="Ouvrir le menu">Menu</button>
+    </div>
+    <nav class="nav" aria-label="Navigation principale">
+      <ul id="nav-list">
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#veille">Veille</a></li>
+        <li class="nav__mobile-only"><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ================= ACCUEIL : image plein écran ================= -->
+    <section id="accueil" class="immersive immersive--hero" data-enter>
+      <img src="https://images.unsplash.com/photo-1660611957745-e9d1925e75cb?w=2000&q=80&auto=format&fit=crop"
+           srcset="https://images.unsplash.com/photo-1660611957745-e9d1925e75cb?w=900&q=75&auto=format&fit=crop 900w,
+                   https://images.unsplash.com/photo-1660611957745-e9d1925e75cb?w=1600&q=78&auto=format&fit=crop 1600w,
+                   https://images.unsplash.com/photo-1660611957745-e9d1925e75cb?w=2400&q=78&auto=format&fit=crop 2400w"
+           sizes="100vw" alt="Clavier d’ordinateur dans une lumière chaude et dorée" fetchpriority="high">
+      <div class="immersive__caption">
+        <h1>Killian Infante, étudiant en BTS SIO SLAM</h1>
+        <a href="#intro" class="label link-line">Parcourir le portfolio</a>
+      </div>
+    </section>
+
+    <!-- ================= INTRO ================= -->
+    <section id="intro" class="story">
+      <p class="story__text">Étudiant en deuxième année de BTS SIO option SLAM à Hitema, je me forme au développement d’applications. Mes premières expériences m’ont appris l’autonomie, l’organisation et l’adaptation aux imprévus. Ce portfolio retrace mon parcours de professionnalisation pour l’épreuve E5.</p>
+      <ul class="story__facts label">
+        <li>Hitema, Paris</li>
+        <li>Promotion 2025 — 2027</li>
+        <li>Draveil (91)</li>
+        <li>Anglais B2</li>
+      </ul>
+      <a href="docs/CV_Infante_Killian.pdf" class="btn label" download>Télécharger mon CV</a>
+    </section>
+
+    <!-- ================= RÉALISATIONS : bandes qui s'ouvrent ================= -->
+    <section id="realisations" class="sec">
+      <header class="title">
+        <h2>Les réalisations</h2>
+        <p class="label">Choisissez un projet</p>
+      </header>
+
+      <div class="strips" role="tablist" aria-label="Réalisations">
+        <div class="strip is-open" style="--bg: var(--sand)">
+          <span class="strip__view"><iframe src="https://k2o-t.github.io/stage_askwe/" title="Aperçu du projet de stage AskWe" loading="lazy"></iframe></span>
+          <span class="strip__hint label" aria-hidden="true">Naviguez dans le site</span>
+          <button class="strip__label label" role="tab" id="t-taskflow" aria-selected="true" aria-controls="p-taskflow">AskWe</button>
         </div>
-    </aside>
+        <div class="strip" style="--bg: var(--clay)">
+          <span class="strip__view"><iframe src="https://k2o-t.github.io/Elegance_Jet/" title="Aperçu d’Elegance Jet" loading="lazy"></iframe></span>
+          <span class="strip__hint label" aria-hidden="true">Naviguez dans le site</span>
+          <button class="strip__label label" role="tab" id="t-elegance" aria-selected="false" aria-controls="p-elegance" tabindex="-1">Elegance Jet</button>
+        </div>
+        <div class="strip" style="--bg: var(--taupe)">
+          <span class="strip__view"><iframe src="https://k2o-t.github.io/Neymar/" title="Aperçu de Fandom Neymar" loading="lazy"></iframe></span>
+          <span class="strip__hint label" aria-hidden="true">Naviguez dans le site</span>
+          <button class="strip__label label" role="tab" id="t-neymar" aria-selected="false" aria-controls="p-neymar" tabindex="-1">Fandom Neymar</button>
+        </div>
+      </div>
 
-    <!-- MAIN CONTENT -->
-    <main class="main">
-        <!-- SECTION ACCUEIL -->
-        <section id="accueil" class="section hero">
-            <div class="hero-bg-pattern"></div>
-            <div class="container">
-                <h1>KILLIAN</h1>
-                <p class="hero-sub">Étudiant <span class="highlight">BTS SIO SLAM</span> </p>
-                
-                <div class="hero-quote">
-                    <i class="fas fa-quote-left"></i>
-                    <p>"Étudiant en BTS SIO option SLAM, motivé à la recherche d’une alternance afin d’acquérir de l’expérience professionnelle. "</p>
-                </div>
-                
-                <div class="hero-stats-compact">
-                    <div class="compact-stat">
-                        <span class="compact-value">1</span>
-                        <span class="compact-label">années d'études</span>
-                    </div>
-                    <div class="compact-stat">
-                        <span class="compact-value">3</span>
-                        <span class="compact-label">projets majeurs</span>
-                    </div>
-                </div>
+      <div class="panels">
+        <article class="panel" role="tabpanel" id="p-taskflow" aria-labelledby="t-taskflow">
+          <div>
+            <p class="label">Stage de 1re année · Mars — mai 2026</p>
+            <h3>Stage chez AskWe</h3>
+            <p>AskWe est une start-up qui développe une application d’entraide entre collègues. J’ai testé l’application mobile et fait des retours sur les évolutions du site web, puis j’ai contribué au développement aux côtés du développeur, notamment sur l’étude d’une messagerie anonyme.</p>
+          </div>
+          <div class="panel__side">
+          <dl class="specs">
+            <div><dt class="label">Technologies</dt><dd>Vue.js, MySQL</dd></div>
+            <div><dt class="label">Compétences</dt><dd>Incidents et évolutions, mode projet, mise à disposition</dd></div>
+          </dl>
+          <p class="actions">
+            <a class="btn btn--dark label" href="https://k2o-t.github.io/stage_askwe/" target="_blank" rel="noopener">Ouvrir le site</a>
+            <a class="btn label" href="https://github.com/K2o-t/stage_askwe" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Voir le code</span></a>
+          </p>
+          </div>
+        </article>
+        <article class="panel" role="tabpanel" id="p-elegance" aria-labelledby="t-elegance" hidden>
+          <div>
+            <p class="label">En formation · 2026</p>
+            <h3>Elegance Jet</h3>
+            <p>Site de vente et de location de jets privés : catalogue, fiches détaillées et formulaire de demande. De la maquette à l’intégration responsive.</p>
+          </div>
+          <div class="panel__side">
+          <dl class="specs">
+            <div><dt class="label">Technologies</dt><dd>HTML, CSS, JavaScript, Bootstrap</dd></div>
+            <div><dt class="label">Compétences</dt><dd>Présence en ligne, mode projet, mise à disposition</dd></div>
+          </dl>
+          <p class="actions">
+            <a class="btn btn--dark label" href="https://k2o-t.github.io/Elegance_Jet/" target="_blank" rel="noopener">Ouvrir le site</a>
+            <a class="btn label" href="https://github.com/K2o-t/Elegance_Jet" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Voir le code</span></a>
+          </p>
+          </div>
+        </article>
+        <article class="panel" role="tabpanel" id="p-neymar" aria-labelledby="t-neymar" hidden>
+          <div>
+            <p class="label">En formation · 2026</p>
+            <h3>Fandom Neymar</h3>
+            <p>Site de fans consacré à la carrière du joueur, avec plusieurs rubriques et une mise en ligne sur GitHub Pages.</p>
+          </div>
+          <div class="panel__side">
+          <dl class="specs">
+            <div><dt class="label">Technologies</dt><dd>HTML, CSS, JavaScript</dd></div>
+            <div><dt class="label">Compétences</dt><dd>Présence en ligne, mise à disposition</dd></div>
+          </dl>
+          <p class="actions">
+            <a class="btn btn--dark label" href="https://k2o-t.github.io/Neymar/" target="_blank" rel="noopener">Ouvrir le site</a>
+            <a class="btn label" href="https://github.com/K2o-t/Neymar" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Voir le code</span></a>
+          </p>
+          </div>
+        </article>
+      </div>
 
-                <div class="hero-actions">
-                    <a href="#projets" class="btn btn-primary">Voir mes projets <i class="fas fa-arrow-right"></i></a>
-                    <a href="#contact" class="btn btn-outline">Me contacter</a>
-                </div>
-            </div>
-        </section>
+      <div class="more">
+        <article>
+          <p class="label">En formation · 2025 — 2027</p>
+          <h3>Ce portfolio</h3>
+          <p>Conçu, versionné sur GitHub et publié sur GitHub Pages. HTML, CSS, JavaScript, Git. Compétences : patrimoine informatique, présence en ligne, mise à disposition, développement professionnel.</p>
+          <p class="actions"><a class="btn label" href="https://github.com/K2o-t/PORTFOLIO" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Voir le code</span></a></p>
+        </article>
+        <!-- À COMPLÉTER : réalisation du stage de 2e année -->
+        <article class="is-todo">
+          <p class="label">Stage de 2e année · 2027</p>
+          <h3>Réalisation à venir</h3>
+          <p>Fiche à compléter avec la mission réalisée en entreprise : contexte, besoin, solution et documents associés.</p>
+        </article>
+      </div>
+    </section>
 
-        <!-- SECTION PARCOURS -->
-        <section id="parcours" class="section">
-            <div class="container">
-                <h2 class="section-title">Parcours</h2>
-                
-                <div class="timeline-enhanced">
-                    <!-- Colonne Formation -->
-                    <div class="timeline-col">
-                        <h3><i class="fas fa-graduation-cap"></i> Formation</h3>
-                        
-                        <div class="timeline-card">
-                            <div class="timeline-year">2025 - 2027</div>
-                            <h4>BTS SIO option SLAM</h4>
-                            <p class="timeline-place">H3 Hitema, Paris</p>
-                            <p class="timeline-desc">Solutions Logicielles et Applications Métiers. Développement web, mobile, bases de données.</p>
-                            <div class="timeline-tags">
-                                <span>Programmation</span>
-                                <span>Réseaux</span>
-                            </div>
-                        </div>
-                        
-                        <div class="timeline-card">
-                            <div class="timeline-year">2025</div>
-                            <h4>BAC Général</h4>
-                            <p class="timeline-place">Lycée Jean Zay, Aulnay-sous-Bois</p>
-                            <p class="timeline-desc">Spécialité mathématiques et anglais.</p>
-                            <div class="timeline-tags">
-                                <span>Mathématiques</span>
-                                <span>Anglais</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Colonne Expériences -->
-                    <div class="timeline-col">
-                        <h3><i class="fas fa-briefcase"></i> Expériences</h3>
-                        
-                        <div class="timeline-card">
-                            <div class="timeline-year">mars. 2026 - mai. 2026</div>
-                            <h4>Stage</h4>
-                            <p class="timeline-place">Askwe</p>
-                            <p class="timeline-desc">Développement pour aider dans la start up.</p>
-                            <div class="timeline-tags">
-                               
-                                <span>Vue.js</span>
-                                <span>MySQL</span>
-                            </div>
-                        </div>
-                        
-                        <div class="timeline-card">
-                            <div class="timeline-year">Juillzt 2025 - Aout 2025</div>
-                            <h4>Stage</h4>
-                            <p class="timeline-place"> Maître nageur</p>
-                            <p class="timeline-desc"></p>
-                            <div class="timeline-tags">
-                              <div>
+    <!-- ================= CHAPITRE : PARCOURS ================= -->
+    <section class="immersive immersive--chapter" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1781275370364-a87a3a9f9d4b?w=2000&q=78&auto=format&fit=crop" alt="" loading="lazy">
+    </section>
 
-                              </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Compétences clés en bref -->
-                <div class="key-skills">
-                    <div class="key-skill"><i class="fas fa-bolt"></i> Frontend</div>
-                    <div class="key-skill"><i class="fas fa-database"></i> Backend</div>
-                    <div class="key-skill"><i class="fas fa-mobile-alt"></i> Mobile</div>
-                    <div class="key-skill"><i class="fas fa-shield-alt"></i> Sécurité</div>
-                </div>
-            </div>
-        </section>
+    <section id="parcours" class="sec">
+      <header class="title">
+        <h2>Le parcours</h2>
+        <p class="label">Formation et expériences</p>
+      </header>
 
-        <!-- SECTION COMPÉTENCES (fichiers détaillés) -->
-        <section id="competences" class="section">
-            <div class="container">
-                <h2 class="section-title">Compétences</h2>
-                
-                <div class="skills-categories">
-                    <!-- Langages -->
-                    <div class="skill-category">
-                        <h3><i class="fas fa-code"></i> Langages</h3>
-                        <div class="files-grid">
-                            <div class="file-item"><i class="fab fa-html5"></i> HTML <span class="file-desc">Structure</span></div>
-                            <div class="file-item"><i class="fab fa-css3-alt"></i> CSS <span class="file-desc">Style</span></div>
-                            <div class="file-item"><i class="fab fa-js"></i> JavaScript <span class="file-desc">ES6+</span></div>
-                            <div class="file-item"><i class="fab fa-php"></i> PHP <span class="file-desc">8.x</span></div>
-                            <div class="file-item"><i class="fab fa-python"></i> Python <span class="file-desc">3.x</span></div>
-                            <div class="file-item"><i class="fab fa-java"></i> Java <span class="file-desc">Spring</span></div>
-                            <div class="file-item"><i class="fas fa-database"></i> SQL <span class="file-desc">MySQL</span></div>
-                        </div>
-                    </div>
-                    
-                    <!-- Frameworks -->
-                    <div class="skill-category">
-                        <h3><i class="fas fa-cubes"></i> Frameworks</h3>
-                        <div class="files-grid">
-                           
-                            <div class="file-item"><i class="fab fa-bootstrap"></i> Bootstrap <span class="file-desc">CSS</span></div>
-                        </div>
-                    </div>
-                    
-                    <!-- Outils -->
-                    <div class="skill-category">
-                        <h3><i class="fas fa-tools"></i> Outils</h3>
-                        <div class="files-grid">
-                            <div class="file-item"><i class="fab fa-github"></i> GitHub <span class="file-desc">CI/CD</span></div>
-                            <div class="file-item"><i class="fas fa-code"></i> VS Code <span class="file-desc">IDE</span></div>
-                            <div class="file-item"><i class="fa-brands fa-figma"></i> Figma <span class="file-desc">Design</span></div>
-                            <div class="file-item"><i class="fa-brands fa-wordpress-simple"></i> WordPress <span class="file-desc">CMS</span></div>
-                        </div>
-                    </div>
+      <div class="wrap cols">
+        <div>
+          <h3 class="col-title label">Formation</h3>
+          <ol class="entries">
+            <li><p class="entries__date label">2025 — 2027</p><h4>BTS SIO option SLAM</h4><p class="entries__place">Hitema, Paris · 2e année en cours</p><p>BTS Services informatiques aux organisations, option Solutions logicielles et applications métiers.</p></li>
+            <li><p class="entries__date label">2024 — 2025</p><h4>Baccalauréat général</h4><p class="entries__place">Lycée Jean Zay, Aulnay-sous-Bois</p><p>Spécialités mathématiques et anglais.</p></li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="col-title label">Expériences en informatique</h3>
+          <ol class="entries">
+            <!-- À COMPLÉTER : stage de 2e année -->
+            <li class="is-todo"><p class="entries__date label">2027</p><h4>Stage de deuxième année</h4><p class="entries__place">Entreprise à compléter</p><p>Missions et technologies à compléter.</p></li>
+            <li><p class="entries__date label">Mars — mai 2026</p><h4>Stage</h4><p class="entries__place">AskWe, start-up, Paris</p><p>Tests de l’application mobile, retours sur les évolutions du site web et contribution au développement, dont l’étude d’une messagerie anonyme.</p></li>
+            <li><p class="entries__date label">2023 · Classe de seconde · 3 semaines</p><h4>Stage d’observation</h4><p class="entries__place">CGEV, Compagnie générale d’effets visuels, Paris 10e</p><p>Découverte d’un studio de post-production cinéma et de ses outils numériques : rigueur et travail en équipe.</p></li>
+          </ol>
 
-        <!-- SECTION PROJETS (iframes enrichies) -->
-        <section id="projets" class="section">
-            <div class="container">
-                <h2 class="section-title">Projets</h2>
-                
-                <div class="projects-showcase">
-                    <!-- Projet Portfolio -->
-                    <div class="project-card featured">
-                        <div class="project-badge">Hébergé sur GitHub</div>
-                        <div class="project-header">
-                            <h3>Elegance Jet</h3>
-                            <span class="project-year">2026</span>
-                        </div>
-                        <div class="iframe-container">
-                            <iframe src="https://k2o-t.github.io/Elegance_Jet/" title="Portfolio" loading="lazy"></iframe>
-                            <div class="iframe-overlay">
-                                <span>Aperçu en direct</span>
-                            </div>
-                        </div>
-                        <p>Site de vente et location de jet privé.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>Bootstrap</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" target="_blank"><i class="fab fa-github"></i> Code source</a>
-                            <a href="https://k2o-t.github.io/Elegance_Jet/" target="_blank"><i class="fas fa-external-link-alt"></i> Démo</a>
-                        </div>
-                    </div>
-                    
-                    <!-- Projet Fandom Neymar -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Fandom Neymar</h3>
-                            <span class="project-year">2026</span>
-                        </div>
-                        <div class="iframe-container">
-                            <iframe src="https://k2o-t.github.io/Neymar/" title="Fandom Neymar" loading="lazy"></iframe>
-                        </div>
-                        <p>Site pour présenter Neymar.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#"><i class="fab fa-github"></i> Code</a>
-                            <a href="https://k2o-t.github.io/Neymar/" target="_blank"><i class="fas fa-external-link-alt"></i> Démo live</a>
-                        </div>
-                    </div>
-                    
-                    <!-- Projet Askwe -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>TaskFlow</h3>
-                            <span class="project-year">2025</span>
-                        </div>
-                        <div class="iframe-container">
-                            <iframe src="https://k2o-t.github.io/stage_askwe/" title="TaskFlow" loading="lazy"></iframe>
-                        </div>
-                        <p>Application de gestion de projets avec système de tickets, authentification et rôles.</p>
-                        <div class="project-tech">
-                            <span>Laravel</span>
-                            <span>MySQL</span>
-                            <span>Tailwind</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#"><i class="fab fa-github"></i> Code</a>
-                            <a href="https://k2o-t.github.io/stage_askwe/"><i class="fas fa-external-link-alt"></i> Démo</a>
-                        </div>
-                    </div>
-        </section>
+          <h3 class="col-title label col-title--next">Autres expériences</h3>
+          <ul class="others">
+            <li><span>Livreur, Tacos Fox, Le Blanc-Mesnil</span><span class="label">Été 2025</span></li>
+            <li><span>Garde d’enfants à domicile</span><span class="label">Depuis 2025</span></li>
+          </ul>
+          <p class="others__note">Autonomie, ponctualité et gestion des imprévus.</p>
+        </div>
+      </div>
 
-        <!-- SECTION VEILLE -->
-        <section id="veille" class="section">
-            <div class="container">
-                <h2 class="section-title">Veille informatique</h2>
-                <p class="veille-subtitle">NVIDIA et les assistants de "code pilotage" — l'IA au service du développeur</p>
+      <div class="wrap tech">
+        <div class="tech__group" style="--n: 5">
+          <h3 class="col-title label">Langages</h3>
+          <ul class="logos">
+            <li><img src="img/logos/html5-original.svg" alt="" width="40" height="40"><span>HTML</span></li>
+            <li><img src="img/logos/css3-original.svg" alt="" width="40" height="40"><span>CSS</span></li>
+            <li><img src="img/logos/javascript-original.svg" alt="" width="40" height="40"><span>JavaScript</span></li>
+            <li><img src="img/logos/php-original.svg" alt="" width="40" height="40"><span>PHP</span></li>
+            <li><img src="img/logos/mysql-original.svg" alt="" width="40" height="40"><span>MySQL</span></li>
+          </ul>
+        </div>
+        <div class="tech__group" style="--n: 3">
+          <h3 class="col-title label">Frameworks et CMS</h3>
+          <ul class="logos">
+            <li><img src="img/logos/vuejs-original.svg" alt="" width="40" height="40"><span>Vue.js</span></li>
+            <li><img src="img/logos/bootstrap-original.svg" alt="" width="40" height="40"><span>Bootstrap</span></li>
+            <li><img src="img/logos/wordpress-plain.svg" alt="" width="40" height="40"><span>WordPress</span></li>
+          </ul>
+        </div>
+        <div class="tech__group" style="--n: 4">
+          <h3 class="col-title label">Outils</h3>
+          <ul class="logos">
+            <li><img src="img/logos/vscode-original.svg" alt="" width="40" height="40"><span>VS Code</span></li>
+            <li><img src="img/logos/git-original.svg" alt="" width="40" height="40"><span>Git</span></li>
+            <li><img src="img/logos/github-original.svg" alt="" width="40" height="40"><span>GitHub</span></li>
+            <li><img src="img/logos/figma-original.svg" alt="" width="40" height="40"><span>Figma</span></li>
+          </ul>
+        </div>
+      </div>
 
-                <div class="veille-problematique">
-                    <i class="fas fa-quote-left"></i>
-                    <p>Comment NVIDIA transforme-t-il le quotidien des développeurs en permettant l'exécution d'assistants de code IA puissants, gratuits et locaux ?</p>
-                </div>
+      <dl class="wrap profile">
+        <div><dt class="label">Langues</dt><dd>Français natif · Anglais B2 · Espagnol B1</dd></div>
+        <div><dt class="label">Atouts</dt><dd>Relation client, ponctualité, organisation, travail en équipe, adaptation</dd></div>
+        <div><dt class="label">Centres d’intérêt</dt><dd>Basket, musique, jeux vidéo</dd></div>
+      </dl>
+    </section>
 
-                <div class="veille-keywords">
-                    <span class="veille-tag">NVIDIA coding assistant</span>
-                    <span class="veille-tag">NVIDIA Nemotron</span>
-                    <span class="veille-tag">NVIDIA NIM VS Code</span>
-                    <span class="veille-tag">Local AI coding assistant RTX</span>
-                </div>
+            <!-- ================= CHAPITRE : VEILLE ================= -->
+    <section id="veille" class="immersive immersive--chapter immersive--warm">
+      <img src="https://images.unsplash.com/photo-1727176763565-1d983341bb95?w=2000&q=78&auto=format&fit=crop" alt="Gros plan sur les ventilateurs d’une carte graphique" loading="lazy">
+      <div class="immersive__caption">
+        <h2>La veille technologique</h2>
+        <a href="#veille-sujet" class="label link-line">NVIDIA et les assistants de code IA</a>
+      </div>
+    </section>
 
-                <div class="veille-axes">
-                    <div class="veille-card">
-                        <div class="veille-card-icon"><i class="fas fa-lock"></i></div>
-                        <h3>Axe 1 — Les copilotes locaux</h3>
-                        <p class="veille-card-label">Sécurité &amp; gratuité</p>
-                        <p>Les outils cloud comme GitHub Copilot envoient le code sur des serveurs externes — un problème pour le secret industriel, en plus d'un abonnement payant. NVIDIA pousse une alternative : exécuter l'assistant directement sur la machine, grâce aux Tensor Cores des cartes GeForce RTX.</p>
-                        <p><strong>En pratique :</strong> des extensions comme Continue.dev ou Tabby se connectent à des moteurs locaux (Ollama) accélérés par la carte NVIDIA — un assistant rapide, gratuit, qui fonctionne même hors connexion.</p>
-                    </div>
+    <section id="veille-sujet" class="sec veille">
+      <div class="wrap">
+        <div class="veille__intro">
+          <p class="label">Problématique</p>
+          <p class="veille__q">Comment NVIDIA rend-il possible l’usage d’assistants de code puissants, ouverts et exécutables en local sur le poste du développeur ?</p>
+        </div>
 
-                    <div class="veille-card">
-                        <div class="veille-card-icon"><i class="fas fa-brain"></i></div>
-                        <h3>Axe 2 — Les modèles Nemotron</h3>
-                        <p class="veille-card-label">Le cerveau IA de NVIDIA</p>
-                        <p>NVIDIA développe aussi ses propres modèles d'IA : la famille Nemotron (Nemotron-3 Nano, Nemotron-Mini). Des modèles volontairement compacts, mais entraînés sur d'immenses bases de code.</p>
-                        <p><strong>En pratique :</strong> capables de générer du code, corriger des bugs ou expliquer un algorithme complexe, tout en tournant sur un simple PC de bureau.</p>
-                    </div>
+        <div class="veille__block">
+          <h3 class="col-title label">Mon dispositif</h3>
+          <ul class="kit">
+            <li><h4>Google Alertes</h4><p>« NVIDIA Nemotron », « NVIDIA NIM », « NVIDIA coding assistant », reçues chaque jour.</p></li>
+            <li><h4>Feedly</h4><p>Flux RSS du NVIDIA Developer Blog, de NVIDIA Newsroom et de Hugging Face.</p></li>
+            <li><h4>GitHub</h4><p>Suivi des versions du dépôt NVIDIA-NeMo/Nemotron.</p></li>
+            <li><h4>LinkedIn et YouTube</h4><p>NVIDIA AI Developer et les conférences GTC.</p></li>
+          </ul>
+          <p class="kit__rhythm">Je reçois les alertes chaque jour, je trie chaque semaine et je rédige une synthèse chaque mois.</p>
+        </div>
 
-                    <div class="veille-card">
-                        <div class="veille-card-icon"><i class="fas fa-cloud"></i></div>
-                        <h3>Axe 3 — Les API NIM dans VS Code</h3>
-                        <p class="veille-card-label">Gratuit et accessible</p>
-                        <p>Pour les développeurs sans GPU puissant, NVIDIA propose les NIM, des microservices d'IA hébergés dans le cloud, accessibles via une clé API gratuite.</p>
-                        <p><strong>En pratique :</strong> il est devenu courant d'intégrer cette clé directement dans une extension VS Code, pour remplacer ou compléter GitHub Copilot en un clic.</p>
-                    </div>
-                </div>
+        <div class="veille__block">
+          <h3 class="col-title label">Les annonces de l’année</h3>
+          <ol class="news">
+            <li><time class="label" datetime="2025-12-15">Déc. 2025</time><h4>Nemotron 3</h4><p>Une famille de modèles ouverts en trois tailles, données d’entraînement publiées.</p><a class="link" href="https://nvidianews.nvidia.com/news/nvidia-debuts-nemotron-3-family-of-open-models" target="_blank" rel="noopener">NVIDIA Newsroom</a></li>
+            <li><time class="label" datetime="2026-03">Mars 2026</time><h4>Nemotron 3 Super</h4><p>120 milliards de paramètres, conçu pour le code et les agents.</p><a class="link" href="https://github.com/NVIDIA-NeMo/Nemotron" target="_blank" rel="noopener">GitHub NVIDIA-NeMo</a></li>
+            <li><time class="label" datetime="2026-08">Août 2026</time><h4>Nemotron 3.5 Lightning</h4><p>Un modèle rapide pour les agents, proposé dans le catalogue NIM.</p><a class="link" href="https://developer.nvidia.com/blog/Nvidia-nemotron-3-5-lightning-delivers-fast-accurate-specialized-task-execution-for-long-running-agents/" target="_blank" rel="noopener">NVIDIA Developer</a></li>
+            <li><time class="label" datetime="2026-10-15">Oct. 2026</time><h4>Nemotron 3.5 Bolt</h4><p>Des modèles de 24 Go et 4 Go pour tourner en local sur une carte GeForce RTX.</p><a class="link" href="https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/" target="_blank" rel="noopener">Blog NVIDIA</a></li>
+          </ol>
+        </div>
 
-                <div class="veille-sources">
-                    <h3><i class="fas fa-link"></i> Sources</h3>
-                    <ul>
-                        <li><span class="source-num">01</span> <a href="https://blogs.nvidia.com/blog/rtx-ai-garage-coding-assistants/" target="_blank">NVIDIA Developer Blog — "How to Run Coding Assistants for Free on RTX AI PCs"</a></li>
-                        <li><span class="source-num">02</span> <a href="https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-4B" target="_blank">Hugging Face / Unsloth — Documentation NVIDIA Nemotron-3 Nano</a></li>
-                        <li><span class="source-num">03</span> <a href="https://www.nvidia.com/gtc/session-catalog/sessions/gtc26-s82356/" target="_blank">NVIDIA GTC 2026 — "Crack the Code: Enable AI Assistants for Massive C++ Codebases"</a></li>
-                    </ul>
-                </div>
-            </div>
-        </section>
+        <div class="veille__block analysis">
+          <h3 class="col-title label">Mon analyse</h3>
+          <p>Les assistants cloud comme GitHub Copilot envoient le code sur des serveurs externes et sont payants. NVIDIA propose deux alternatives : faire tourner un modèle Nemotron sur sa propre carte RTX, avec Continue.dev ou Tabby branchés sur Ollama, ou passer par les API NIM gratuites dans VS Code. En un an, ces modèles sont devenus assez légers pour un simple PC. Pour le métier que je prépare, c’est une vraie option en entreprise : le code reste sur le poste et les données des clients sont protégées.</p>
+          <p class="analysis__src">Source complémentaire : <a class="link" href="https://blogs.nvidia.com/blog/rtx-ai-garage-coding-assistants/" target="_blank" rel="noopener">NVIDIA, assistants de code sur PC RTX</a></p>
+        </div>
+      </div>
+    </section>
 
-        <!-- SECTION CONTACT -->
-        <section id="contact" class="section">
-            <div class="container">
-                <h2 class="section-title">Contact</h2>
-                
-                <div class="contact-grid">
-                    <div class="contact-info-card">
-                        <h3>Restons en contact</h3>
-                        <p>Intéressé par mon profil ? N'hésitez pas à me contacter pour toute opportunité ou collaboration.</p>
-                        
-                        <div class="contact-details">
-                            <div class="contact-item">
-                                <i class="fas fa-envelope"></i>
-                                <div>
-                                    <span class="contact-label">Email</span>
-                                    <span class="contact-value">killian.infante@email.com</span>
-                                </div>
-                            </div>
-                            <div class="contact-item">
-                                <i class="fas fa-phone"></i>
-                                <div>
-                                    <span class="contact-label">Téléphone</span>
-                                    <span class="contact-value">+33 6 12 34 56 78</span>
-                                </div>
-                            </div>
-                            <div class="contact-item">
-                                <i class="fas fa-map-marker-alt"></i>
-                                <div>
-                                    <span class="contact-label">Localisation</span>
-                                    <span class="contact-value">Paris, France</span>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-social">
-                            <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
-                            <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-availability">
-                        <h3>Disponibilité</h3>
-                        <div class="availability-badge">
-                            <span class="status-dot"></span>
-                            Recherche alternance 2026
-                        </div>
-                        <p>Réponse sous 24h</p>
-                        <div class="availability-calendar">
-                            <div class="calendar-placeholder">
-                                <i class="fas fa-calendar-check"></i>
-                                <span>Disponible dès maintenant</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <!-- FOOTER -->
-        <footer>
-            <p>© 2026 Killian Infante — BTS SIO SLAM</p>
-        </footer>
-    </main>
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="contact">
+      <div class="contact__img">
+        <img src="https://images.unsplash.com/photo-1620365602462-40d8f2cdd84c?w=1400&q=75&auto=format&fit=crop" alt="Ordinateur portable beige posé sur une table claire" loading="lazy">
+      </div>
+      <div class="contact__text">
+        <h2>Échangeons</h2>
+        <p>Une question sur mon parcours ou sur une réalisation ? Je vous réponds avec plaisir.</p>
+        <dl class="specs">
+          <div><dt class="label">E-mail</dt><dd><a class="link" href="mailto:killian.mugi@gmail.com">killian.mugi@gmail.com</a></dd></div>
+          <div><dt class="label">Ville</dt><dd>Draveil (91)</dd></div>
+          <div><dt class="label">GitHub</dt><dd><a class="link" href="https://github.com/K2o-t" target="_blank" rel="noopener">github.com/K2o-t</a></dd></div>
+          <!-- Remplace par l'URL de ton profil LinkedIn -->
+          <div><dt class="label">LinkedIn</dt><dd><a class="link" href="https://www.linkedin.com/" target="_blank" rel="noopener">Mon profil</a></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a href="#accueil" class="brand">
+      <span class="brand__name">Killian Infante</span>
+      <span class="brand__sub">Portfolio E5</span>
+    </a>
+    <p class="label">BTS SIO option SLAM · Hitema · © <span id="year">2026</span></p>
+    <p class="foot__credit">Photographies Unsplash, licence Unsplash. Logos Devicon.</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
